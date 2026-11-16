@@ -1,6 +1,6 @@
 # Roles and access
 
-From v1.28.0 the Newsroom has three roles. The old super admin role is being merged into admin.
+The Newsroom has three roles. The old super admin role was merged into admin in v1.28.0.
 
 | Role | Who | What they can do |
 |---|---|---|
